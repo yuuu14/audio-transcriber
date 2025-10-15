@@ -19,3 +19,6 @@ pretrained_models/
 # VS Code
 .vscode/
 
+# Transcript files
+transcript/
+
