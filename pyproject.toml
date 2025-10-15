@@ -1,0 +1,39 @@
+[project]
+name = "audio-transcriber"
+version = "0.1.0"
+description = "Personal audio transcriber"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "speechbrain>=1.0.3",
+    "torchaudio>=2.0.0",
+    "ffmpeg-python",
+    "soundfile",
+    "scipy",
+    "psutil>=7.1.0",
+    "transformers>=4.57.0",
+    "openai-whisper>=20250625",
+    "setuptools-rust>=1.12.0",
+    "click>=8.3.0",
+]
+
+[[tool.uv.index]]
+url = "https://mirrors.aliyun.com/pypi/simple/"
+default = true
+
+[tool.ruff.lint]
+select = [
+    "E",  # pycodestyle
+    "F",  # Pyflakes
+    "I",  # isort
+    "A",  # flake8-builtins
+]
+ignore = [
+    "E501",  # line-too-long
+    "E402",  # module-import-not-at-top-of-file
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.0",
+]
